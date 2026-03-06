@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Create Recipe</title>
+</head>
+
+<body>
+
+<h2>Create Recipe</h2>
+
+<form id="recipeForm">
+
+<input type="text" id="title" placeholder="Recipe Title" required>
+<br><br>
+
+<textarea id="ingredients" placeholder="Ingredients"></textarea>
+<br><br>
+
+<textarea id="instructions" placeholder="Instructions"></textarea>
+<br><br>
+
+<input type="number" id="time" placeholder="Cooking Time">
+<br><br>
+
+<input type="number" id="servings" placeholder="Servings">
+<br><br>
+<label>Recipe Image</label>
+<input type="file" id="image">
+<br><br>
+
+<button type="submit">Create Recipe</button>
+
+</form>
+
+<script src="js/api.js"></script>
+<script src="js/recipe.js"></script>
+
+</body>
+</html>

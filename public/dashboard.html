@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+<h1>User Dashboard</h1>
+
+<h3 id="welcome"></h3>
+
+<button onclick="location.href='createRecipe.html'">
+Create Recipe
+</button>
+
+<h2>Search Recipes</h2>
+
+<input type="text" id="search" placeholder="Search recipes">
+
+<select id="difficulty">
+<option value="">All Difficulty</option>
+<option value="easy">Easy</option>
+<option value="medium">Medium</option>
+<option value="hard">Hard</option>
+</select>
+
+<input type="number" id="maxTime" placeholder="Max Cooking Time">
+
+<button onclick="searchRecipes()">Search</button>
+
+<hr>
+
+<h2>Recipes</h2>
+<div id="recipes"></div>
+
+<div id="pagination"></div>
+
+<hr>
+
+<h2>My Favorite Recipes</h2>
+<div id="favorites"></div>
+<hr>
+
+<h2>Activity Feed</h2>
+
+<div id="feed"></div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="js/api.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/reviews.js"></script>
+<script src="js/social.js"></script>
+
+</body>
+</html>
